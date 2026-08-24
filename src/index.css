@@ -1,0 +1,30 @@
+:root {
+  --navy: #0a1a4a;
+  --navy-light: #142a6b;
+  --orange: #d9720f;
+  --orange-light: #f2a154;
+  --green: #2f8f5b;
+  --red: #d94f4f;
+  --purple: #7a4fc9;
+  --bg: #f4f6fb;
+  --card-bg: #ffffff;
+  --text-dark: #1c2333;
+  --text-muted: #6b7280;
+  --border: #e5e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
